@@ -1,0 +1,208 @@
+{
+  "mode": "quiz",
+  "en": {
+    "voice": "Ryan",
+    "delivery": "Speak in clear conversational English like a curious science presenter. Bright, natural, brisk delivery. No laughter or extra sounds.",
+    "tempo": 1.12,
+    "scenes": [
+      [
+        "jump_hook",
+        "Where will he land?",
+        "This train is doing a hundred kilometers an hour. Leo jumps straight up."
+      ],
+      [
+        "jump_pick",
+        "Make your pick",
+        "Does he land behind the mark, right on it, or in front?"
+      ],
+      [
+        "jump_land",
+        "Same spot",
+        "Right on the mark! The train is moving straight at a steady speed."
+      ],
+      [
+        "jump_speed",
+        "He’s moving too",
+        "Before he jumps, Leo is already moving forward just as fast as the train."
+      ],
+      [
+        "jump_track",
+        "From the platform",
+        "Watch from the platform. In just six tenths of a second, he travels almost seventeen meters."
+      ],
+      [
+        "jump_pair",
+        "One jump, two views",
+        "Inside the train, he goes straight up and down. From outside, he traces an arc."
+      ],
+      [
+        "jump_brake",
+        "What if it brakes?",
+        "Now the train starts braking while he's in the air. Watch the mark under his feet."
+      ],
+      [
+        "jump_end",
+        "Inertia",
+        "The train slows down. Leo keeps his forward speed, so he lands ahead of the mark. That's inertia."
+      ]
+    ],
+    "seeds": {
+      "jump_track": 110,
+      "jump_brake": 110,
+      "jump_pair": 110
+    },
+    "variants": {
+      "explainer": {
+        "scenes": [
+          [
+            "jump_hook",
+            "Jumping at 100 km/h",
+            "This train is doing a hundred kilometers an hour. Leo jumps straight up."
+          ],
+          [
+            "jump_land",
+            "Same spot",
+            "The train moves straight at a steady speed, so Leo lands on the same spot."
+          ],
+          [
+            "jump_speed",
+            "He’s moving too",
+            "Before he jumps, Leo is already moving forward just as fast as the train."
+          ],
+          [
+            "jump_track",
+            "From the platform",
+            "Watch from the platform. In just six tenths of a second, he travels almost seventeen meters."
+          ],
+          [
+            "jump_pair",
+            "One jump, two views",
+            "Inside the train, he goes straight up and down. From outside, he traces an arc."
+          ],
+          [
+            "jump_brake",
+            "When the train slows",
+            "Now the train starts braking while he's in the air. Watch the mark under his feet."
+          ],
+          [
+            "jump_end",
+            "Inertia",
+            "The train slows down. Leo keeps his forward speed, so he lands ahead of the mark. That's inertia."
+          ]
+        ],
+        "seeds": {
+          "jump_hook": 110,
+          "jump_land": 110,
+          "jump_speed": 113,
+          "jump_track": 110,
+          "jump_pair": 110,
+          "jump_brake": 110,
+          "jump_end": 117
+        }
+      }
+    }
+  },
+  "de": {
+    "voice": "Ryan",
+    "delivery": "Sprich auf Hochdeutsch, natürlich und lebendig wie ein neugieriger Wissenschaftsmoderator. Klares, zügiges Tempo, ohne zusätzliche Geräusche.",
+    "tempo": 1.18,
+    "scenes": [
+      [
+        "jump_hook",
+        "Wo landet er?",
+        "Der Zug fährt hundert Kilometer pro Stunde. Leo springt senkrecht nach oben."
+      ],
+      [
+        "jump_pick",
+        "Was meinst du?",
+        "Was glaubst du? Landet Leo hinter dem Kreuz, genau darauf oder weiter vorne?"
+      ],
+      [
+        "jump_land",
+        "Gleiche Stelle",
+        "Genau auf der Markierung! Der Zug fährt geradeaus und bleibt gleich schnell."
+      ],
+      [
+        "jump_speed",
+        "Leo fährt mit",
+        "Schon vor dem Sprung bewegt sich Leo genauso schnell vorwärts wie der Zug."
+      ],
+      [
+        "jump_track",
+        "Vom Bahnsteig aus",
+        "Schau vom Bahnsteig aus zu. In nur sechs Zehntelsekunden legt Leo fast siebzehn Meter zurück."
+      ],
+      [
+        "jump_pair",
+        "Zwei Blickwinkel",
+        "Im Zug geht es für Leo senkrecht hoch und wieder runter. Von außen siehst du einen Bogen."
+      ],
+      [
+        "jump_brake",
+        "Und wenn er bremst?",
+        "Jetzt bremst der Zug, während Leo in der Luft ist. Achte auf die Markierung unter seinen Füßen."
+      ],
+      [
+        "jump_end",
+        "Trägheit",
+        "Der Zug wird langsamer. Leo behält sein Tempo und landet deshalb vor der Markierung. Das ist Trägheit."
+      ]
+    ],
+    "seeds": {
+      "jump_pick": 110,
+      "jump_speed": 112,
+      "jump_brake": 110,
+      "jump_end": 112
+    },
+    "variants": {
+      "explainer": {
+        "scenes": [
+          [
+            "jump_hook",
+            "Ein Sprung bei 100 km/h",
+            "Der Zug fährt hundert Kilometer pro Stunde. Leo springt senkrecht nach oben."
+          ],
+          [
+            "jump_land",
+            "Gleiche Stelle",
+            "Der Zug fährt gleichmäßig geradeaus. Deshalb landet Leo wieder auf dem Kreuz."
+          ],
+          [
+            "jump_speed",
+            "Leo fährt mit",
+            "Schon vor dem Sprung bewegt sich Leo genauso schnell vorwärts wie der Zug."
+          ],
+          [
+            "jump_track",
+            "Vom Bahnsteig aus",
+            "Schau vom Bahnsteig aus zu. In nur sechs Zehntelsekunden legt Leo fast siebzehn Meter zurück."
+          ],
+          [
+            "jump_pair",
+            "Zwei Blickwinkel",
+            "Im Zug geht es für Leo senkrecht hoch und wieder runter. Von außen siehst du einen Bogen."
+          ],
+          [
+            "jump_brake",
+            "Beim Bremsen",
+            "Jetzt bremst der Zug, während Leo in der Luft ist. Achte auf die Markierung unter seinen Füßen."
+          ],
+          [
+            "jump_end",
+            "Trägheit",
+            "Der Zug wird langsamer. Leo behält sein Tempo und landet deshalb vor der Markierung. Das ist Trägheit."
+          ]
+        ],
+        "seeds": {
+          "jump_hook": 110,
+          "jump_land": 110,
+          "jump_speed": 112,
+          "jump_track": 114,
+          "jump_pair": 115,
+          "jump_brake": 110,
+          "jump_end": 112
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "en": {"seeds":{"closing":68,"order":110},"voice":"Ryan", "title":"The last train", "tag":"STORYTELLING", "scenes":[
+    ["station","Two openings","Which version would you keep watching?"],
+    ["order","Version one","Mia grabbed a coffee. She got to the platform just in time to see the last train leave."],
+    ["closing","Story over","You already know the ending. What if we change the order?"],
+    ["clock","Version two","The last train leaves in two minutes. Mia is still in line for coffee."],
+    ["race","One question","Will she make it? Suddenly, every second the barista spends steaming milk matters."],
+    ["split","How it works","The last train gives her something to lose. Two minutes gives her a deadline."],
+    ["depart","Time’s up","Mia reaches the platform just as the doors close. At least the coffee is hot."],
+    ["formula","Try it yourself","Start with what could go wrong. Tell us how much time is left. Then make us wait for the answer."]
+  ]},
+  "de": {"voice":"Ryan", "title":"Der letzte Zug", "tag":"STORYTELLING", "scenes":[
+    ["station","Zwei Einstiege","Bei welcher Version würdest du weiterschauen?"],
+    ["order","Erste Version","Mia kaufte einen Kaffee, ging zum Bahnsteig und verpasste den letzten Zug nach Hause."],
+    ["closing","Geschichte vorbei","Du kennst schon das Ende. Hör dir die gleiche Geschichte in einer anderen Reihenfolge an."],
+    ["clock","Zweite Version","Der letzte Zug fährt in zwei Minuten. Mia steht immer noch am Kaffeestand in der Schlange."],
+    ["race","Eine Frage","Schafft sie es noch? Plötzlich zählt jede Sekunde, die der Barista zum Milchaufschäumen braucht."],
+    ["split","So funktioniert’s","Der letzte Zug zeigt, was auf dem Spiel steht. Zwei Minuten setzen ihr ein Zeitlimit."],
+    ["depart","Zeit abgelaufen","Als sie den Bahnsteig erreicht, schließen sich die Türen. Wenigstens ist der Kaffee heiß."],
+    ["formula","Probier’s aus","Sag zuerst, was schiefgehen kann. Zeig uns, wie viel Zeit bleibt. Und dann lass uns auf die Antwort warten."]
+  ]}
+}

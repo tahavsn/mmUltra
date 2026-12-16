@@ -1,0 +1,9 @@
+{
+  "image": "penguin.png",
+  "credit": "mmUltra original, scripts/penguin.py",
+  "question": "GUESS THE ANIMAL",
+  "answer": "PENGUIN!",
+  "levels": [2, 4, 8, 16, 32, 64],
+  "seconds_per_pass": [0.76, 0.59, 0.43, 0.29, 0.17, 0.085],
+  "hold": 2.2
+}

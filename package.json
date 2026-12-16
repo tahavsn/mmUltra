@@ -1,0 +1,49 @@
+{
+  "name": "mmultra",
+  "version": "0.3.0-alpha.1",
+  "description": "Create personalized short videos locally from interactive terminal templates.",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "bin": {
+    "mmultra": "bin/mmultra.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/mmultra.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "files": [
+    "bin/mmultra.cjs",
+    "scripts/cli.py",
+    "scripts/engine.py",
+    "scripts/storage.py",
+    "scripts/personalize.py",
+    "scripts/slice.py",
+    "scripts/arena*.py",
+    "scripts/race*.py",
+    "scripts/orbit*.py",
+    "scripts/lesson*.py",
+    "scripts/jump_art.py",
+    "arena/*.json",
+    "music/*.json",
+    "racing/*.json",
+    "lessons/train-jump.json",
+    "puzzles/slice.json",
+    "puzzles/penguin.png",
+    "puzzles/octopus.json",
+    "puzzles/octopus.png",
+    "profiles/example.json",
+    "requirements*.txt",
+    "LICENSE",
+    "ASSETS.md",
+    "OUTPUT-PERMISSION.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tahavsn/mmUltra.git"
+  }
+}

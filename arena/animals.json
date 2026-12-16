@@ -1,0 +1,7 @@
+{
+  "seed": 31,
+  "teams": ["FOX", "PANDA", "FROG", "OWL", "TIGER", "BUNNY", "BAT", "SHARK"],
+  "lives": 3,
+  "speed": 310,
+  "zone_degrees": 65
+}
