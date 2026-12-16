@@ -3,7 +3,6 @@
   "version": "0.3.0-alpha.1",
   "description": "Create personalized short videos locally from interactive terminal templates.",
   "license": "GPL-3.0-only",
-  "private": true,
   "bin": {
     "mmultra": "bin/mmultra.cjs"
   },
