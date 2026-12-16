@@ -253,6 +253,6 @@ Open the MP4s under local/renders. The original artwork is included. To redraw i
 
 Each grid size needs one MIDI note and one start time in seconds per variant. Start at zero and end before the reveal. The renderer rounds times to frames, uses the square of the grid size for the counter and plays a rising chord at reveal. The integration check targets the supplied 720 × 1280 pilot.
 
-Hmmm... sooo if anyone really uses this (I doubt it) or even reads this it means your someone special since I don't really promote my open source projects. What I want to say is thank you and if you think you can do it better feel free to help out :)
+Hmmm... sooo if anyone really uses this (I doubt it) or even reads this it means you're someone special since I don't really promote my open source projects. What I want to say is thank you and if you think you can do it better feel free to help out :)
 
 Have FUN and make some monaaayyyy!! :D
